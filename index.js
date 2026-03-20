@@ -3,7 +3,12 @@ alert(`Hello, ${username}! Let's do a quick math quiz.`);
 
 let score = 0;
 
-const q1Answer = Number(prompt("What is 1 + 2?\n[1] 2\n[2] 3\n[3] 4"));
+const q1Answer = Number(
+  prompt(`What is 1 + 2?
+    [1] 2
+    [2] 3
+    [3] 4`),
+);
 if (Number.isNaN(q1Answer)) {
   alert("You must enter a number.");
 } else if (q1Answer === 2) {
